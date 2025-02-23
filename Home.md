@@ -1,23 +1,23 @@
-# ProductCamel\0 Project I Tribute
+# Project Camel\0 Project I Tribute
 
 /imagen logo
 
-_ProjectCamel\0 logo_
+_Project Camel\0 logo_
 ***
 
-## ProjectCamel\0 - Group Members & Photo
+## Project Camel\0 - Group Members & Photo
 
 **Marc Amo Mateu** -Roles - [Link to GitHub](https://github.com/mxarc)
 
-** ** - Roles - [Link to GitHub]()
+**Iker Salas Gallardo** - Roles - [Link to GitHub](https://github.com/JoseTurdeZarandieta)
 
-** ** - Roles - [Link to GitHub]()
+**Jose Tur de Zarandieta** - Roles - [Link to GitHub](https://github.com/Biker13)
 
 /imagen miembros
 
 ***
 
-# Welcome to our BoomberMan wiki!
+# Welcome to our BomberMan wiki!
 
 / imagen titulo juego
 
