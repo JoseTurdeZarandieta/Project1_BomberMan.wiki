@@ -21,7 +21,7 @@ _ProjectCamel\0 logo_
 
 / imagen titulo juego
 
-_Bubble Bobble logo_
+_BomberMan logo_
 ***
 ## Index
 
