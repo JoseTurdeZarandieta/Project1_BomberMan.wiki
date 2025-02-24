@@ -21,8 +21,8 @@ _Project Camel\0 logo_
 
 / imagen titulo juego
 
-![Bomberman logo]("https://github.com/JoseTurdeZarandieta/Project1_BomberMan/blob/main/resources/Bomberman%20logo.png")
-***
+![Bomberman logo]("https://github.com/JoseTurdeZarandieta/Project1_BomberMan/blob/main/resources/Wiki%20images/Bomberman_NES_US_Box.webp")
+
 ## Index
 
 1. [**General Analysis**](https://github.com/JoseTurdeZarandieta/Project1_BomberMan/wiki/1.General-Analysis)
@@ -35,6 +35,7 @@ _Project Camel\0 logo_
 
 Bomberman is a maze videogame where the player control a robot that deploy bombs. To go through the level the player must kill all the enemies with the bombs and find the exit door that is hidden in the back of a softblock.
 
+![gameplay](https://github.com/JoseTurdeZarandieta/Project1_BomberMan/blob/main/resources/Wiki%20images/Gameplay.webp)
 /imagen gif gameplay
 
 ***
