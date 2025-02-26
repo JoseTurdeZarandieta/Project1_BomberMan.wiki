@@ -21,7 +21,7 @@ _Project Camel\0 logo_
 
 / imagen titulo juego
 
-![Bomberman logo]("https://github.com/JoseTurdeZarandieta/Project1_BomberMan/blob/main/resources/Wiki%20images/Bomberman_NES_US_Box.webp")
+![Bomberman logo](https://github.com/JoseTurdeZarandieta/Project1_BomberMan/blob/main/resources/Wiki%20images/Bomberman_NES_US_Box.webp)
 
 ## Index
 
