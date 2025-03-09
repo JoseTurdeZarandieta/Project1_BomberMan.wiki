@@ -2,9 +2,6 @@
 
 ![imagenlogo](https://github.com/JoseTurdeZarandieta/Project1_BomberMan/blob/main/resources/0_ProjectCamel0_Logo.webp)
 
-resources/0. ProjectCamel0_Logo.jpg
-
-_Project Camel\0 logo_
 ***
 
 ## Project Camel\0 - Group Members & Photo
