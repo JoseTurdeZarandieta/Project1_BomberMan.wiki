@@ -1,7 +1,7 @@
 # Project Camel\0 Project I Tribute
 
 /imagen logo
-![Bomberman logo](https://github.com/JoseTurdeZarandieta/Project1_BomberMan/main/resources/0. ProjectCamel0_Logo.jpg.webp)
+![Bomberman logo](https://github.com/JoseTurdeZarandieta/Project1_BomberMan/resources/0. ProjectCamel0_Logo.jpg.webp)
 
 resources/0. ProjectCamel0_Logo.jpg
 
