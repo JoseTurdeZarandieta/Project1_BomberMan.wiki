@@ -6,11 +6,11 @@
 
 ## Project Camel\0 - Group Members & Photo
 
-**Marc Amo Mateu** -Roles - [Link to GitHub](https://github.com/mxarc)
+**Marc Amo Mateu** - Developer and Designer - [Link to GitHub](https://github.com/mxarc)
 
-**Iker Salas Gallardo** - Roles - [Link to GitHub](https://github.com/Biker13)
+**Iker Salas Gallardo** - Developer and Designer - [Link to GitHub](https://github.com/Biker13)
 
-**Jose Tur de Zarandieta** - Roles - [Link to GitHub](https://github.com/JoseTurdeZarandieta)
+**Jose Tur de Zarandieta** - Developer and Designer - [Link to GitHub](https://github.com/JoseTurdeZarandieta)
 
 
 ***
