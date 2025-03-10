@@ -32,7 +32,5 @@
 
 Bomberman is a maze videogame where the player control a robot that deploy bombs. To go through the level the player must kill all the enemies with the bombs and find the exit door that is hidden in the back of a softblock.
 
-![gameplay](https://github.com/JoseTurdeZarandieta/Project1_BomberMan/blob/main/resources/Home/Gameplay.webp)
-
 ![Gif](https://github.com/JoseTurdeZarandieta/Project1_BomberMan/blob/main/resources/Home/bomberman%20gif%20.gif)
 ***
