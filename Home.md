@@ -12,13 +12,11 @@
 
 **Jose Tur de Zarandieta** - Roles - [Link to GitHub](https://github.com/JoseTurdeZarandieta)
 
-/imagen miembros
 
 ***
 
 # Welcome to our BomberMan wiki!
 
-/ imagen titulo juego
 
 ![Bomberman logo](https://github.com/JoseTurdeZarandieta/Project1_BomberMan/blob/main/resources/Home/Bomberman_NES_US_Box.webp)
 
