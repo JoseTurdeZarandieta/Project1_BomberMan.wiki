@@ -20,7 +20,7 @@
 # Welcome to our BomberMan wiki!
 
 
-![Bomberman logo](https://github.com/JoseTurdeZarandieta/Project1_BomberMan/blob/raylib-quickstart-main/resources/Home/Bomberman_NES_US_Box.webp)
+![Bomberman logo](https://github.com/JoseTurdeZarandieta/Project1_BomberMan/blob/main/raylib-quickstart-main/resources/Home/Bomberman_NES_US_Box.webp)
 
 ## Index
 
